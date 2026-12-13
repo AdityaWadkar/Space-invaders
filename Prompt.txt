@@ -1,0 +1,52 @@
+Build a 2D Space Invaders game in Python using pygame. Put it in one file called main.py. Look at the snapshot image in this folder and match its layout, score board and style.
+
+WINDOW
+- Size 600x600, title "Space Invaders", 60 FPS.
+- Use the images and sounds already in Game Images and Game Sounds folder respectively:
+  welcome.png, background.jpg, background1.jpg, spaceship.png,
+  enemy1.png, enemy2.png, enemy3.png, bullet.png, enemybullet.png,
+  b1.wav (music, loops), shoot.wav, explosion.mp3
+- You can take referenc of the actual game that was created prevously 
+  by me which is present in   Sample snapshot of actual project folder
+
+SCREENS
+1. Welcome screen: show welcome.png with 3 buttons: Controls, START, Quit. Enter key = start the game. C key = open Controls.
+2. Controls screen: show background.jpg and list these controls:
+   Arrow keys / WASD = move, Space = fire, P = pause, Esc = quit, Enter = start.
+   Also write: "If an enemy goes off the screen, you lose a life." Add a START button.
+3. Game screen: described below.
+4. Pause screen: press P to pause. Show "PAUSED" with Continue and Quit buttons on current screen itself.
+5. Game over screen: show background1.jpg and "Your Score: X". Play explosion.mp3. Add Replay and Quit buttons. Enter key also replays.
+
+GAMEPLAY
+- Background (background.jpg) scrolls down slowly in a loop.
+- Player ship starts near the bottom center. It moves in all four directions (speed 4) and must stay inside the screen.
+- Space fires a bullet upward and plays shoot.wav. Add a short cooldown so bullets cannot be spammed.
+- Player has 5 lives and a health bar of 300 shown under the ship (red background, green for remaining health).
+- Enemies come in 3 types (enemy1, enemy2, enemy3), picked randomly. They appear at random places above the screen and move down at speed 2.
+- Enemies shoot enemybullet.png downward at random times, about once every 2 seconds each.
+
+RULES
+- Player bullet hits an enemy: enemy disappears, score +1.
+- Enemy bullet hits the player: health -10.
+- Enemy touches the player ship: health -10 and the enemy disappears.
+- Enemy reaches the bottom of the screen: lose 1 life.
+- Game over when lives reach 0 or health reaches 0.
+- Use pixel-perfect collision (masks), not simple boxes.
+
+LEVELS
+- Level 1 has 7 enemies. When all enemies are gone, the level goes up and the next wave has 5 more enemies than the last.
+- Levels 1-3: single bullet.
+- Levels 4-7: player fires 2 bullets at once, enemies speed 2.4.
+- Level 8 and above: player fires 3 bullets at once, enemies speed 3.
+
+HUD (always visible during play)
+- Lives at top-left, Score at top-center, Level at top-right. White text.
+
+CODE QUALITY
+- Keep the code clean with comments. No crashes on restart or quit.
+
+PYTHON VERSION:
+- python 3.11.0 version is present in system
+- At the end PLease create requriements.txt file so that I can simply install 
+  all requred package and tell me how to run it.

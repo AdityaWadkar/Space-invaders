@@ -1,0 +1,6 @@
+Test 1: Player movement
+Test 2: Shooting system
+Test 3: Enemies and collisions
+Test 4: Different levels
+Test 5: Pause and resume
+Test 6: Game over and replay
