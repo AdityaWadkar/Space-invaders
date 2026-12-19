@@ -1,0 +1,30 @@
+Prompt 1 (making game smooth):
+I have built the Space Invaders game, 
+but the game doesn't feel smooth. Fix it. I'm facing an issue while firing bullets.
+
+Prompt 2:
+please fix it and let me know ho wit goes, also apart from that here are few more upfate on screen
+
+Please fix these 4 issues in my Space Invaders game (main.py):
+
+1. Controls screen: some text goes off the right edge of the screen. Keep all text fully inside the window.
+2. Play area: the Lives, Score and Level text sit a little too low. Move them slightly up.
+3. Game over screen: the background image already contains the words "Game Over", 
+    so remove the extra "Game Over" text and shit the score to top center. Keep the score and buttons.
+4. Player and enemy ship: make it 25% bigger (1.25x). Keep its collision accurate.
+
+Don't change anything else. Tell me exactly what you changed.
+
+Prompt 3(Finding bug):
+Review the code carefully and list any bugs, logic errors or possible crashes. 
+Don't change the code yet. 
+For each one, tell me where it is, what goes wrong, and how serious it is.
+
+Prompt 3 A (fix the bugs):
+Fix the bugs you listed. Don't change anything else, and tell me exactly what you changed.
+
+prompt 4 (reduce lines):
+Refactor the code to reduce the number of lines without removing any features or changing behavior. 
+Keep the same screens, controls, levels, enemy behavior, sounds and UI. Remove duplicate and unused code. 
+Keep it readable, and don't squeeze logic into hard-to-read one-liners. 
+Tell me the line count before and after.
